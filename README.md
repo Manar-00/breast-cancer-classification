@@ -35,6 +35,10 @@ Classifying breast tumors as **malignant** or **benign** from 30 cell-nucleus me
 
 <p align="center"><img src="images/pca_clusters.png" width="90%"/></p>
 
+The **dendrograms** show why: single and average linkage chain points together and split off only a few outliers at the top. **Ward linkage** produces two clear, balanced groups, matching K-Means.
+
+<p align="center"><img src="images/dendrograms.png" width="90%"/></p>
+
 ## Key takeaways
 - After scaling, the classes are close to **linearly separable**, so simple linear models win and are easy to interpret.
 - Gaussian NB is hurt by **strongly correlated features** (radius, perimeter and area), which break its independence assumption.
